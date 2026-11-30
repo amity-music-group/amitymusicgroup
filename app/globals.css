@@ -7,6 +7,11 @@
   --color-foreground: #111111;
   --color-surface: #eeeeee;
   --color-muted: #666666;
+
+  /* Amity brand — sampled from the logo: black tile, red dot, off-white A */
+  --color-brand: #0e0e10;
+  --color-accent: #ff5438;
+  --color-brand-ink: #f2efe8;
 }
 
 :root {
@@ -16,6 +21,9 @@
   --surface: #eeeeee;
   --border: rgba(0, 0, 0, 0.1);
   --muted: #666666;
+
+  --brand: #0e0e10;
+  --accent: #ff5438;
 }
 
 * {
@@ -53,7 +61,7 @@ img {
 }
 
 ::selection {
-  background: #111111;
+  background: #ff5438;
   color: #ffffff;
 }
 
@@ -94,6 +102,6 @@ img {
 }
 
 :focus-visible {
-  outline: 2px solid #111111;
+  outline: 2px solid #ff5438;
   outline-offset: 4px;
 }
