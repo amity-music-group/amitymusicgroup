@@ -164,8 +164,9 @@ export async function sendBlast(options: {
   }
 
   const html = [
-    `<div style="font-family: Arial, Helvetica, sans-serif; max-width: 600px; margin: 0 auto; color: #160D2C;">`,
-    `<p style="font-size: 11px; font-weight: bold; letter-spacing: 0.25em; color: #4922EB;">AMITY MUSIC GROUP</p>`,
+    `<div style="font-family: Arial, Helvetica, sans-serif; max-width: 600px; margin: 0 auto; color: #0e0e10;">`,
+    `<img src="${SITE_URL}/amity-logo-tile.png" width="40" height="40" alt="Amity Music Group" style="display: block; border-radius: 8px;" />`,
+    `<p style="font-size: 11px; font-weight: bold; letter-spacing: 0.25em; color: #0e0e10;">AMITY MUSIC GROUP</p>`,
     ...options.message
       .split(/\n{2,}/)
       .map((p) => `<p style="font-size: 15px; line-height: 1.7;">${escapeHtml(p).replace(/\n/g, "<br />")}</p>`),
