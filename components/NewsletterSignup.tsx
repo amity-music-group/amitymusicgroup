@@ -65,7 +65,7 @@ export default function NewsletterSignup() {
           type="submit"
           disabled={status === "loading"}
           aria-label="Subscribe"
-          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-lg text-black transition hover:bg-white/85 disabled:opacity-50"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-lg text-black transition hover:bg-accent hover:text-white disabled:opacity-50"
         >
           {status === "loading" ? "…" : "→"}
         </button>
