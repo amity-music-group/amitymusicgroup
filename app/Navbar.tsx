@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -46,8 +47,15 @@ export default function Navbar() {
           <Link
             href="/"
             aria-label="Amity Music Group home"
-            className="shrink-0 text-base font-semibold tracking-tight text-black"
+            className="flex shrink-0 items-center gap-2.5 text-base font-semibold tracking-tight text-black"
           >
+            <Image
+              src="/amity-logo-tile.png"
+              alt=""
+              width={32}
+              height={32}
+              className="h-8 w-8"
+            />
             Amity Music Group
           </Link>
 
@@ -62,7 +70,7 @@ export default function Navbar() {
                 aria-current={isActive(item.href) ? "page" : undefined}
                 className={`shrink-0 rounded-full px-3 py-1.5 text-[15px] transition-colors hover:text-black ${
                   isActive(item.href)
-                    ? "bg-white font-medium text-black"
+                    ? "bg-brand font-medium text-white"
                     : "text-black/60"
                 }`}
               >
@@ -79,9 +87,16 @@ export default function Navbar() {
           <Link
             href="/"
             aria-label="Amity Music Group home"
-            className="text-base font-semibold tracking-tight text-black"
+            className="flex items-center gap-2.5 text-base font-semibold tracking-tight text-black"
             onClick={() => setOpen(false)}
           >
+            <Image
+              src="/amity-logo-tile.png"
+              alt=""
+              width={32}
+              height={32}
+              className="h-8 w-8"
+            />
             Amity Music Group
           </Link>
           <button

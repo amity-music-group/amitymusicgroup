@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import Link from "next/link";
 
@@ -55,8 +56,15 @@ export default function AdminNav({ sessionName }: { sessionName: string }) {
           <div className="flex flex-wrap items-center justify-between gap-4">
             <Link
               href="/admin"
-              className="text-sm font-bold tracking-[0.2em] text-[#111111]"
+              className="flex items-center gap-2.5 text-sm font-bold tracking-[0.2em] text-[#111111]"
             >
+              <Image
+                src="/amity-logo-tile.png"
+                alt=""
+                width={28}
+                height={28}
+                className="h-7 w-7"
+              />
               AMITY MUSIC GROUP{" "}
               <span className="text-neutral-500">ADMIN</span>
             </Link>
@@ -96,7 +104,7 @@ export default function AdminNav({ sessionName }: { sessionName: string }) {
                 aria-current={isActive(link.href) ? "page" : undefined}
                 className={`rounded-full px-4 py-2 text-sm transition ${
                   isActive(link.href)
-                    ? "bg-[#111111] font-bold text-white"
+                    ? "bg-brand font-bold text-white"
                     : "text-neutral-600 hover:text-black"
                 }`}
               >
@@ -112,8 +120,15 @@ export default function AdminNav({ sessionName }: { sessionName: string }) {
         <div className="flex min-h-14 items-center justify-between gap-4 px-4">
           <Link
             href="/admin"
-            className="text-sm font-bold tracking-[0.2em] text-[#111111]"
+            className="flex items-center gap-2.5 text-sm font-bold tracking-[0.2em] text-[#111111]"
           >
+            <Image
+              src="/amity-logo-tile.png"
+              alt=""
+              width={28}
+              height={28}
+              className="h-7 w-7"
+            />
             AMITY MUSIC GROUP{" "}
             <span className="text-neutral-500">ADMIN</span>
           </Link>

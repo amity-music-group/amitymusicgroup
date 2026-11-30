@@ -75,13 +75,13 @@ export default async function Home() {
           <div className="mt-9 flex flex-wrap gap-x-8 gap-y-3">
             <Link
               href="/about"
-              className="inline-flex items-center gap-2 text-base font-medium transition hover:text-neutral-500"
+              className="inline-flex items-center gap-2 text-base font-medium transition hover:text-accent"
             >
               Discover Amity <span aria-hidden="true">→</span>
             </Link>
             <Link
               href="/labels"
-              className="inline-flex items-center gap-2 text-base font-medium transition hover:text-neutral-500"
+              className="inline-flex items-center gap-2 text-base font-medium transition hover:text-accent"
             >
               Explore our companies <span aria-hidden="true">→</span>
             </Link>
@@ -119,7 +119,7 @@ export default async function Home() {
               </h2>
               <Link
                 href="/artists"
-                className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-neutral-500"
+                className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-accent"
               >
                 Explore artists <span aria-hidden="true">→</span>
               </Link>
@@ -185,7 +185,7 @@ export default async function Home() {
 
             <Link
               href="/about"
-              className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-neutral-500"
+              className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-accent"
             >
               More about Amity <span aria-hidden="true">→</span>
             </Link>
@@ -221,7 +221,7 @@ export default async function Home() {
                   <p className="mt-4 text-base leading-7 text-neutral-600">
                     {area.description}
                   </p>
-                  <span className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition group-hover:text-neutral-500">
+                  <span className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition group-hover:text-accent">
                     Explore services <span aria-hidden="true">→</span>
                   </span>
                 </Link>
@@ -230,7 +230,7 @@ export default async function Home() {
 
             <Link
               href="/services"
-              className="mt-10 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-neutral-500"
+              className="mt-10 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-accent"
             >
               Explore all services <span aria-hidden="true">→</span>
             </Link>
@@ -255,7 +255,7 @@ export default async function Home() {
             </p>
             <Link
               href="/labels"
-              className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-neutral-500"
+              className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-accent"
             >
               Explore our companies <span aria-hidden="true">→</span>
             </Link>
@@ -278,7 +278,7 @@ export default async function Home() {
             </p>
             <Link
               href="/about"
-              className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-neutral-500"
+              className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-accent"
             >
               Discover our approach <span aria-hidden="true">→</span>
             </Link>
@@ -330,7 +330,7 @@ export default async function Home() {
             </p>
             <Link
               href="/contact"
-              className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-neutral-500"
+              className="mt-8 inline-flex items-center gap-2 text-base font-medium text-black transition hover:text-accent"
             >
               Contact Amity <span aria-hidden="true">→</span>
             </Link>
