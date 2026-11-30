@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { FormEvent, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
@@ -188,7 +189,14 @@ export default function AdminLoginPage() {
 
   return (
     <div className="mx-auto max-w-md py-16">
-      <p className="text-xs font-bold uppercase tracking-[0.3em] text-[#111111]">
+      <Image
+        src="/amity-logo-tile.png"
+        alt="Amity Music Group logo"
+        width={48}
+        height={48}
+        className="h-12 w-12"
+      />
+      <p className="mt-5 text-xs font-bold uppercase tracking-[0.3em] text-[#111111]">
         Amity Music Group <span className="text-neutral-500">Admin</span>
       </p>
       <h1 className="mt-4 text-3xl font-black tracking-tight">
@@ -290,7 +298,7 @@ export default function AdminLoginPage() {
           <button
             type="submit"
             disabled={loading}
-            className="mt-6 w-full rounded-md bg-[#111111] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-black disabled:cursor-not-allowed disabled:opacity-50"
+            className="mt-6 w-full rounded-md bg-[#111111] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-accent disabled:cursor-not-allowed disabled:opacity-50"
           >
             {loading ? "Please wait…" : title.submit}
           </button>
