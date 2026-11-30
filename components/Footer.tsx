@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import NewsletterSignup from "@/components/NewsletterSignup";
 
@@ -32,13 +33,21 @@ export default function Footer({
       <div className="mx-auto max-w-7xl px-6 pb-10 pt-14 sm:pt-20 lg:px-8">
         <div className="grid gap-14 border-b border-white/10 pb-14 lg:grid-cols-[1fr_auto] lg:items-start">
           <div>
-            <p className="text-5xl font-light leading-none tracking-tight sm:text-7xl lg:text-8xl">
+            <Image
+              src="/amity-mark-white.png"
+              alt="Amity Music Group logo"
+              width={56}
+              height={56}
+              className="h-14 w-14"
+            />
+            <p className="mt-6 text-5xl font-light leading-none tracking-tight sm:text-7xl lg:text-8xl">
               Amity
             </p>
             <p className="mt-2 text-2xl font-light leading-none tracking-tight text-white/50 sm:text-4xl">
               Music Group
             </p>
-            <p className="mt-8 max-w-sm text-sm leading-7 text-white/60">
+            <div aria-hidden="true" className="mt-8 h-[3px] w-12 bg-accent" />
+            <p className="mt-6 max-w-sm text-sm leading-7 text-white/60">
               {footerText}
             </p>
             <p className="mt-3 text-sm text-white/60">{tagline}</p>
